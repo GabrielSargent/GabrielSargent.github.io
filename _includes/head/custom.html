@@ -47,4 +47,23 @@
 </style>
 {% endif %}
 
+{% if page.scholar_paper %}
+<meta name="citation_title" content="{{ page.title | escape }}">
+{% for author in page.scholar_paper.authors %}
+<meta name="citation_author" content="{{ author | escape }}">
+{% endfor %}
+<meta name="citation_publication_date" content="{{ page.scholar_paper.date | escape }}">
+<meta name="citation_pdf_url" content="{{ page.scholar_paper.pdf | absolute_url | escape }}">
+{% if page.scholar_paper.conference %}
+<meta name="citation_conference_title" content="{{ page.scholar_paper.conference | escape }}">
+<meta name="citation_volume" content="{{ page.scholar_paper.volume }}">
+<meta name="citation_firstpage" content="{{ page.scholar_paper.firstpage }}">
+<meta name="citation_lastpage" content="{{ page.scholar_paper.lastpage }}">
+<meta name="citation_publisher" content="{{ page.scholar_paper.publisher | escape }}">
+{% endif %}
+{% if page.scholar_paper.arxiv %}
+<meta name="citation_arxiv_id" content="{{ page.scholar_paper.arxiv | escape }}">
+{% endif %}
+{% endif %}
+
 <!-- end custom head snippets -->

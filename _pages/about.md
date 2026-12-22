@@ -29,11 +29,11 @@ I am a third-year PhD student in the [Department of Statistics and Operations Re
 ## Publications
 - **[Prediction-Powered LLM Ranking with Adaptively Collected Human Feedback](https://arxiv.org/abs/2611.13186)**.  
 **Gabriel Sargent**, Will Wei Sun, Zhengwu Zhang, and Yufeng Liu.  
-*Preprint, 2026.*
+*Preprint, 2026.* &nbsp;·&nbsp; [Abstract](/publications/pp-rank/) &nbsp;·&nbsp; [PDF](/files/PP_Rank.pdf)
 
 - **[Prediction-Powered Adaptive Inference with Pretrained AI Models for Contextual Bandits](/files/PPAI.pdf)**.  
 **Gabriel Sargent**, Will Wei Sun, Zhengwu Zhang, and Yufeng Liu.  
-*International Conference on Machine Learning (ICML), 2026.*
+*International Conference on Machine Learning (ICML), 2026.* &nbsp;·&nbsp; [Abstract](/publications/ppai/) &nbsp;·&nbsp; [PMLR](https://proceedings.mlr.press/v306/sargent26a.html)
 
 ## Professional Service
 - Reviewer: *Journal of the American Statistical Association (JASA)*
