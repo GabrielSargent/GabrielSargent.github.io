@@ -19,7 +19,7 @@ I am a third-year PhD student in the [Department of Statistics and Operations Re
 ## News
 
 <ul style="padding-left: 1.25em;">
-<li style="margin-bottom: 0.45em;"><strong>Nov 2026</strong> — New preprint: <a href="https://arxiv.org/abs/2611.13186">Prediction-Powered LLM Ranking with Adaptively Collected Human Feedback</a>. We develop an LLM evaluation framework that combines adaptively collected human feedback with inexpensive LLM-judge feedback to enable more precise, statistically valid model comparisons at lower evaluation cost.</li>
+<li style="margin-bottom: 0.45em;"><strong>Nov 2026</strong> — New preprint: <a href="/files/PP_Rank.pdf">Prediction-Powered LLM Ranking with Adaptively Collected Human Feedback</a>. We develop an LLM evaluation framework that combines adaptively collected human feedback with inexpensive LLM-judge feedback to enable more precise, statistically valid model comparisons at lower evaluation cost.</li>
 
 <li style="margin-bottom: 0.45em;"><strong>Aug 2026</strong> — Received second place in the <a href="https://yinzor.cmuinforms.org/poster_competition/index.html">YinzOR Poster Competition</a> at Carnegie Mellon University.</li>
 
@@ -27,13 +27,13 @@ I am a third-year PhD student in the [Department of Statistics and Operations Re
 </ul>
 
 ## Publications
-- **[Prediction-Powered LLM Ranking with Adaptively Collected Human Feedback](/publications/pp-rank/)**.  
+- **[Prediction-Powered LLM Ranking with Adaptively Collected Human Feedback](/files/PP_Rank.pdf)**.  
 **Gabriel Sargent**, Will Wei Sun, Zhengwu Zhang, and Yufeng Liu.  
-*Preprint, 2026.* &nbsp;·&nbsp; [PDF](/files/PP_Rank.pdf) &nbsp;·&nbsp; [arXiv](https://arxiv.org/abs/2611.13186)
+*Preprint, 2026.* &nbsp;·&nbsp; [arXiv](https://arxiv.org/abs/2611.13186)
 
-- **[Prediction-Powered Adaptive Inference with Pretrained AI Models for Contextual Bandits](/publications/ppai/)**.  
+- **[Prediction-Powered Adaptive Inference with Pretrained AI Models for Contextual Bandits](/files/PPAI.pdf)**.  
 **Gabriel Sargent**, Will Wei Sun, Zhengwu Zhang, and Yufeng Liu.  
-*International Conference on Machine Learning (ICML), 2026.* &nbsp;·&nbsp; [PDF](/files/PPAI.pdf) &nbsp;·&nbsp; [PMLR](https://proceedings.mlr.press/v306/sargent26a.html)
+*International Conference on Machine Learning (ICML), 2026.* &nbsp;·&nbsp; [PMLR](https://proceedings.mlr.press/v306/sargent26a.html)
 
 ## Professional Service
 - Reviewer: *Journal of the American Statistical Association (JASA)*
